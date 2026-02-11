@@ -1,3 +1,0 @@
-pytest~=9.0.2
-selenium~=4.40.0
-webdriver-manager~=4.0.2
